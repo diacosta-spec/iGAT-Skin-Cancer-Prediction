@@ -1,0 +1,18 @@
+# Private data
+data/*.xlsx
+data/*.npz
+data/splits/
+
+# Trained models
+models/
+
+# Results
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
